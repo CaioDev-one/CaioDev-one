@@ -49,10 +49,10 @@ Atualmente, também estou colocando em prática o caminho entre o código e o de
 
 Interface para organizar ordens de serviço de uma assistência técnica, com cadastro de técnicos, busca, filtros e criação e edição de atendimentos.
 
-**Stack:** `React` `JavaScript` `Bootstrap` `Vite`  
+**Stack do front-end:** `React` `JavaScript` `Bootstrap` `Vite`  
 **Em prática:** componentização, gerenciamento de estado, navegação e persistência com `localStorage`.
 
-<sub>Demonstração front-end em desenvolvimento, com autenticação simulada e dados locais ao navegador.</sub>
+**Status:** back-end em desenvolvimento. A demonstração atual do front-end utiliza autenticação simulada e dados locais ao navegador.
 
 ### [TramaSul · Cloud & CI/CD ↗](https://github.com/CaioDev-one/lab11-tramasul)
 
