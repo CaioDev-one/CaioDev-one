@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Caio Cabral — Desenvolvedor Full Stack</title>
+  <desc id="desc">Versão compacta do banner em estilo terminal, com Java, React e SQL.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="600" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1726"/>
+      <stop offset=".6" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#10283A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#91C5E9" stroke-opacity=".05"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="598" height="388" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="600" height="390" fill="url(#background)"/>
+    <rect width="600" height="390" fill="url(#grid)"/>
+    <rect width="600" height="3" fill="url(#accent)"/>
+    <path d="M0 58H600" stroke="#A5D4F3" stroke-opacity=".15"/>
+    <circle cx="29" cy="31" r="6" fill="#FA7970"/>
+    <circle cx="51" cy="31" r="6" fill="#EAC55F"/>
+    <circle cx="73" cy="31" r="6" fill="#5BBF8A"/>
+    <text x="102" y="37" fill="#8AA5BD" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="16">caio@github: ~/profile</text>
+    <text x="35" y="119" fill="#67E8F9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="21"><tspan fill="#50809C">$</tspan><tspan dx="13">whoami</tspan></text>
+    <text x="32" y="199" fill="#F0F7FF" font-family="'DejaVu Sans', Arial, sans-serif" font-weight="700" font-size="65" letter-spacing="-3">Caio Cabral<tspan fill="#67E8F9">.</tspan></text>
+    <text x="36" y="241" fill="#B6CCDF" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="21" letter-spacing="1.1">DESENVOLVEDOR FULL STACK</text>
+    <g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="20" text-anchor="middle">
+      <rect x="35" y="273" width="103" height="42" rx="7" fill="#112B38" stroke="#67E8F9" stroke-opacity=".25"/>
+      <text x="86.5" y="300" fill="#9BEAF4">Java</text>
+      <rect x="151" y="273" width="114" height="42" rx="7" fill="#112B38" stroke="#67E8F9" stroke-opacity=".25"/>
+      <text x="208" y="300" fill="#9BEAF4">React</text>
+      <rect x="278" y="273" width="93" height="42" rx="7" fill="#112B38" stroke="#67E8F9" stroke-opacity=".25"/>
+      <text x="324.5" y="300" fill="#9BEAF4">SQL</text>
+    </g>
+    <path d="M35 347H565" stroke="#A5D4F3" stroke-opacity=".12"/>
+    <text x="36" y="373" fill="#8CAABD" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15">code. commit. evolve.</text>
+    <text x="564" y="373" text-anchor="end" fill="#67E8F9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15">CaioDev-one</text>
+  </g>
+  <rect x=".5" y=".5" width="599" height="389" rx="18.5" stroke="#284157"/>
+</svg>

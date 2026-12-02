@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Caio Cabral — Desenvolvedor Full Stack</title>
+  <desc id="desc">Banner em estilo terminal, com fundo azul profundo, detalhes em ciano e as tecnologias Java, React e SQL.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1120" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1726"/>
+      <stop offset=".55" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#10283A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset=".6" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="822" y1="102" x2="1030" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142B3D"/>
+      <stop offset="1" stop-color="#0C1928"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#91C5E9" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="1118" height="358" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1120" height="360" fill="url(#background)"/>
+    <rect width="1120" height="360" fill="url(#grid)"/>
+    <rect width="1120" height="3" fill="url(#accent)"/>
+    <path d="M0 51H1120" stroke="#A5D4F3" stroke-opacity=".12"/>
+    <circle cx="30" cy="28" r="5" fill="#FA7970"/>
+    <circle cx="49" cy="28" r="5" fill="#EAC55F"/>
+    <circle cx="68" cy="28" r="5" fill="#5BBF8A"/>
+    <text x="94" y="33" fill="#8AA5BD" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13">caio@github: ~/profile</text>
+    <text x="1086" y="33" text-anchor="end" fill="#7892A9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12">CaioDev-one</text>
+
+    <text x="49" y="104" fill="#67E8F9" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="16"><tspan fill="#50809C">$</tspan><tspan dx="10">whoami</tspan></text>
+    <text x="45" y="190" fill="#F0F7FF" font-family="'DejaVu Sans', Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-3">Caio Cabral<tspan fill="#67E8F9">.</tspan></text>
+    <text x="50" y="230" fill="#B6CCDF" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="18" letter-spacing="2.3">DESENVOLVEDOR FULL STACK</text>
+
+    <g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="14" text-anchor="middle">
+      <rect x="49" y="263" width="83" height="32" rx="6" fill="#112B38" stroke="#67E8F9" stroke-opacity=".22"/>
+      <text x="90.5" y="284" fill="#9BEAF4">Java</text>
+      <rect x="143" y="263" width="94" height="32" rx="6" fill="#112B38" stroke="#67E8F9" stroke-opacity=".22"/>
+      <text x="190" y="284" fill="#9BEAF4">React</text>
+      <rect x="248" y="263" width="73" height="32" rx="6" fill="#112B38" stroke="#67E8F9" stroke-opacity=".22"/>
+      <text x="284.5" y="284" fill="#9BEAF4">SQL</text>
+    </g>
+
+    <g stroke="#67E8F9" stroke-opacity=".18" stroke-width="1.5">
+      <path d="M774 132H730L702 160H671"/>
+      <path d="M774 192H710L680 222H646"/>
+      <path d="M774 252H743L706 289H658"/>
+      <path d="M1018 132H1051L1085 98H1122"/>
+      <path d="M1018 192H1120"/>
+      <path d="M1018 252H1062L1096 286H1120"/>
+      <circle cx="671" cy="160" r="4" fill="#102337"/>
+      <circle cx="646" cy="222" r="4" fill="#102337"/>
+      <circle cx="658" cy="289" r="4" fill="#102337"/>
+    </g>
+    <rect x="774" y="90" width="244" height="204" rx="14" fill="url(#panel)" stroke="#67E8F9" stroke-opacity=".25"/>
+    <path d="M797 113H807M797 113V123M995 113H985M995 113V123M797 271H807M797 271V261M995 271H985M995 271V261" stroke="#67E8F9" stroke-opacity=".55"/>
+    <text x="896" y="145" text-anchor="middle" fill="#6B94AD" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="11" letter-spacing="3">BUILD / LEARN</text>
+    <g stroke="#67E8F9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M854 174L831 192L854 210"/>
+      <path d="M938 174L961 192L938 210"/>
+      <path d="M909 165L883 220"/>
+    </g>
+    <text x="896" y="250" text-anchor="middle" fill="#A1BDCF" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12" letter-spacing="1">code. commit. evolve.</text>
+    <path d="M49 326H1071" stroke="#A5D4F3" stroke-opacity=".1"/>
+    <text x="50" y="345" fill="#678BA7" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="10" letter-spacing="1.6">SOFTWARE · INTERFACES · DADOS</text>
+    <circle cx="978" cy="341" r="3" fill="#67E8F9"/>
+    <text x="1070" y="345" text-anchor="end" fill="#8CAABD" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="10">em construção</text>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="359" rx="18.5" stroke="#284157"/>
+</svg>
